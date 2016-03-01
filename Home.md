@@ -1,1 +1,1 @@
-I suggest the safety of data committed to a filesystem should be viewed as the responsibility of that filesystem.
+"The safety of data committed to a filesystem should be viewed as a responsibility of that filesystem."
